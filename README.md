@@ -1,36 +1,66 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Aqlenso | Beyond Intelligence
 
-## Getting Started
+Aqlenso is a futuristic, AI-driven digital agency and R&D lab translating complex neural architecture into market-dominant power. This project is a comprehensive redesign of the Aqlenso digital infrastructure, structured into three primary divisions.
 
-First, run the development server:
+## 🌌 Project Divisions
+
+The platform is organized into three core pillars, each serving a distinct purpose in the AI ecosystem:
+
+### 1. **Aqlenso Studio**
+**Creative Intelligence Division**
+Combines high-end design with artificial intelligence to build scalable digital products and automated business systems.
+- **AI Creative Studio:** AI-driven branding, content creation, and marketing automation.
+- **AI Agents & Chatbots:** Intelligent customer support and sales automation systems.
+- **AI Business Systems:** Custom AI-powered CRMs and workflow optimization tools.
+
+### 2. **Aqlenso Labs**
+**Advanced R&D Division**
+Focuses on deep technical innovation, scalable infrastructure, and experimental technologies.
+- **AI Product Development:** Precision engineering of MVPs and production-ready AI systems.
+- **Data Intelligence:** Transforming high-velocity raw data into actionable market intelligence.
+- **Fintech Platforms:** High-throughput algorithmic trading cores and DeFi systems.
+- **AI Healthcare:** Predictive diagnostics and patient care optimization.
+- **ML Infrastructure:** Scalable pipelines and model deployment frameworks.
+
+### 3. **Aqlenso Academy**
+**AI Learning Platform**
+Training the next generation of AI practitioners and AI-native organizations.
+- Foundational & Advanced AI Courses
+- Intensive AI Engineering Bootcamps
+- Professional Prompt Engineering Mastery
+- Enterprise AI Strategy & Implementation
+- Research Resources & Developer Tools
+
+## 🛠 Technical Architecture
+
+- **Framework:** [Next.js](https://nextjs.org/) (App Router)
+- **Styling:** [Tailwind CSS](https://tailwindcss.com/)
+- **Animations:** [GSAP](https://greensock.com/gsap/) (GreenSock Animation Platform) for 3D tilts and smooth transitions.
+- **Smooth Scrolling:** Integrated Lenis/Custom Smooth Scroll providers.
+- **Typography:** Syncopate (Title) & Inter (Body).
+
+## 🚀 Getting Started
+
+First, install the dependencies:
+
+```bash
+npm install
+```
+
+Then, run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📐 Design Philosophy
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Futuristic Aesthetic:** High-contrast dark mode with neon accents (Cyan/Purple).
+- **Interactive Depth:** 3D hover effects, glassmorphism, and micro-animations.
+- **Performance:** Optimized asset loading and responsive layout orchestration.
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+© 2026 Aqlenso. Architecting the Impossible.
